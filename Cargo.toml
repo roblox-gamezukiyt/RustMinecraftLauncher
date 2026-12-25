@@ -1,0 +1,19 @@
+[package]
+name = "mclauncher"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "=0.29.1"
+ureq = { version = "2", features = ["json"] }
+serde_json = "1"
+zip = "2"
+rfd = "0.15"
+dirs = "5"
+open = "5"
+wry = "0.47"
+tao = "0.30"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+sha1 = "0.10"
+
+[workspace]
